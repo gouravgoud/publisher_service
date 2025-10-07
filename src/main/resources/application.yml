@@ -1,0 +1,10 @@
+server:
+  port: 8081   # 8080 for publisher, 8081 for subscriber
+
+spring:
+  application:
+    name: publisher_service
+  data:
+    redis:
+      host: 127.0.0.1
+      port: 6379
